@@ -14,6 +14,9 @@ ref.: https://wiki.cdot.senecacollege.ca/wiki/Dhrystone_howto
 ```
 
 ### 3. Run
+
+- Enter 100000000 to ask for number of runs.
+
 ```
 ~/Dhrystone_BBB$ gcc_dry2
 ...
