@@ -1,4 +1,5 @@
 ref.: https://wiki.cdot.senecacollege.ca/wiki/Dhrystone_howto
+ref.: https://github.com/Keith-S-Thompson/dhrystone
 
 ### 1. Obtain code
 ```
