@@ -2,6 +2,8 @@ ref.: https://wiki.cdot.senecacollege.ca/wiki/Dhrystone_howto
 
 ref.: https://github.com/Keith-S-Thompson/dhrystone
 
+ref.: http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dai0273a/index.html
+
 ref.: http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dai0273a/ar01s05.html
 
 
